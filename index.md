@@ -1,0 +1,3 @@
+there is a blur while scrolling down
+let the calculator be after the hero section. remove any brand of admin or firebase though we are using them.
+add a credit feature towards the footer. reduce the length of the page, use a blue-purple like color and color white as primary colour, probaly red as secondary. display the few schools and then a click more for more to show or dsplay the rest in another page. use futuristic designs, glassmorphism effects and other cool stuff, remove google sign in. keep the logo. build a $40k landing page formy clients. you can reference unsplashimages.
